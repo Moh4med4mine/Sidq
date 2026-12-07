@@ -88,7 +88,7 @@ export function ClientsPage({ clients, onAddClient, onCreateInvoice }: ClientsPa
                     <td className="px-6 py-4 text-right">
                       <button
                         onClick={() => onCreateInvoice(c.id)}
-                        className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-3 py-1.5 text-xs font-semibold text-emerald-400 transition-all hover:bg-emerald-500/20"
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-primary/40 bg-primary/10 px-3 py-1.5 text-xs font-semibold text-primary transition-all hover:bg-primary/20"
                       >
                         <ReceiptText className="h-3.5 w-3.5" />
                         Créer une facture

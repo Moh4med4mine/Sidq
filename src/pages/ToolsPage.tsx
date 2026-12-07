@@ -8,11 +8,11 @@ function Result({ label, value, highlight }: { label: string; value: string; hig
   return (
     <div
       className={`flex items-center justify-between rounded-xl px-4 py-3 ${
-        highlight ? 'bg-emerald-500/10 ring-1 ring-emerald-500/30' : 'bg-zinc-950/60'
+        highlight ? 'bg-primary/10 ring-1 ring-primary/30' : 'bg-zinc-950/60'
       }`}
     >
-      <span className={`text-sm ${highlight ? 'font-medium text-emerald-300' : 'text-zinc-400'}`}>{label}</span>
-      <span className={`text-sm font-bold tabular-nums ${highlight ? 'text-emerald-400' : 'text-zinc-100'}`}>{value}</span>
+      <span className={`text-sm ${highlight ? 'font-medium text-primary' : 'text-zinc-400'}`}>{label}</span>
+      <span className={`text-sm font-bold tabular-nums ${highlight ? 'text-primary' : 'text-zinc-100'}`}>{value}</span>
     </div>
   );
 }
@@ -29,9 +29,9 @@ function CalculatorShell({
   children: React.ReactNode;
 }) {
   return (
-    <Card className="p-6 transition-colors hover:border-emerald-500/30">
+    <Card className="p-6 transition-colors hover:border-primary/30">
       <div className="mb-1 flex items-center gap-2.5">
-        <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-400">
+        <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/15 text-primary">
           {icon}
         </div>
         <h2 className="text-lg font-semibold text-white">{title}</h2>

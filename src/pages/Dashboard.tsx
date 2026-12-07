@@ -70,7 +70,7 @@ export function Dashboard({ clients, invoices, activity }: DashboardProps) {
           value={formatEuro(stats.ca)}
           sub="Factures payées (TTC)"
           icon={<TrendingUp className="h-4 w-4" />}
-          accent="emerald"
+          accent="primary"
         />
         <StatCard
           label="En attente de paiement"
@@ -136,7 +136,7 @@ export function Dashboard({ clients, invoices, activity }: DashboardProps) {
         {/* Flux d'activité */}
         <Card className="p-6">
           <h2 className="mb-1 flex items-center gap-2 text-lg font-semibold text-white">
-            <Activity className="h-5 w-5 text-emerald-400" />
+            <Activity className="h-5 w-5 text-primary" />
             Activité récente
           </h2>
           <p className="mb-6 text-xs text-zinc-500">
@@ -150,7 +150,7 @@ export function Dashboard({ clients, invoices, activity }: DashboardProps) {
             <ul className="max-h-80 space-y-3 overflow-y-auto pr-1">
               {activity.slice(0, 12).map((a) => (
                 <li key={a.id} className="flex items-start gap-3">
-                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-emerald-500" />
+                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary" />
                   <div className="min-w-0">
                     <p className="text-sm text-zinc-200">{a.message}</p>
                     <p className="text-xs text-zinc-600">{formatDate(a.date)}</p>

@@ -18,7 +18,7 @@ interface InvoicesPageProps {
 }
 
 const statusStyles: Record<InvoiceStatus, string> = {
-  paye: 'bg-emerald-500/15 text-emerald-400 ring-emerald-500/30',
+  paye: 'bg-primary/15 text-primary ring-primary/30',
   attente: 'bg-amber-500/15 text-amber-400 ring-amber-500/30',
   retard: 'bg-red-500/15 text-red-400 ring-red-500/30',
 };
@@ -196,7 +196,7 @@ export function InvoicesPage({ invoices, clients, onSaveInvoice, onUpdateStatus,
                       items: [...editing.items, { id: uid(), description: '', quantity: 1, unitPrice: 0 }],
                     })
                   }
-                  className="inline-flex items-center gap-1 text-xs font-medium text-emerald-400 transition-colors hover:text-emerald-300"
+                  className="inline-flex items-center gap-1 text-xs font-medium text-primary transition-colors hover:text-primary/80"
                 >
                   <Plus className="h-3.5 w-3.5" />
                   Ajouter une ligne
@@ -272,7 +272,7 @@ export function InvoicesPage({ invoices, clients, onSaveInvoice, onUpdateStatus,
                   <span>TVA ({editing.vatRate}%)</span>
                   <span className="tabular-nums">{formatEuro(invoiceTotals(editing.items, editing.vatRate).vat)}</span>
                 </div>
-                <div className="mt-2 flex justify-between border-t border-zinc-800 pt-2 font-bold text-emerald-400">
+                <div className="mt-2 flex justify-between border-t border-zinc-800 pt-2 font-bold text-primary">
                   <span>Total TTC</span>
                   <span className="tabular-nums">{formatEuro(invoiceTotals(editing.items, editing.vatRate).totalTTC)}</span>
                 </div>
